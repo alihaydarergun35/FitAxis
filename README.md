@@ -2,9 +2,9 @@
 
 Spor ve beslenme rehberi sunan, tek sayfalık duyarlı (responsive) web sitesi. İzmir Konak Meslek Yüksekokulu Bilgisayar Programcılığı Programı, Web Tasarımı dersi projesidir.
 
-- **Canlı site:** BURAYA_CANLI_LINK
-- **Figma tasarımı:** BURAYA_FIGMA_LINKI
-- **Hazırlayan:** AD SOYAD
+- **Canlı site:** https://alihaydarergun35.github.io/FitAxis/
+- **Figma tasarımı:** https://www.figma.com/design/HPzg5roglfowIscKIafLFK/Untitled--Copy-?node-id=0-1
+- **Hazırlayan:** Ali Haydar Ergun
 
 ## Ekran görüntüleri
 
