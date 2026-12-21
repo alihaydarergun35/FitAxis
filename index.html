@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FitAxis: düzenli antrenman ve doğru beslenme için sade ve anlaşılır rehberler.">
+  <title>FitAxis | Spor ve Beslenme Rehberi</title>
+
+  <!-- Google Fonts: Vollkorn (başlık ve menü), IBM Plex Sans Condensed (metin) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vollkorn:wght@400;600;700&family=IBM+Plex+Sans+Condensed:wght@400;600&display=swap">
+
+  <link rel="icon" href="assets/logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 1) ÜST MENÜ -->
+  <header class="ust-menu" id="anasayfa">
+    <a class="logo" href="#anasayfa"><img src="assets/logo.png" alt="FitAxis logosu"></a>
+    <span class="marka">FitAxis</span>
+
+    <!-- Sadece küçük ekranlarda görünür -->
+    <button class="menu-dugme" id="menuDugme" type="button" aria-label="Menüyü aç veya kapat" aria-expanded="false" aria-controls="menu">☰</button>
+
+    <nav class="menu" id="menu" aria-label="Ana menü">
+      <a href="#anasayfa">Anasayfa</a>
+      <a href="#hizmetler">Hizmetlerimiz</a>
+      <a href="#hakkimizda">Hakkımızda</a>
+      <a href="#sss">SSS</a>
+      <a href="#iletisim">İletişim</a>
+      <a class="buton" href="#iletisim">Başvuru Yap</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 2) KARŞILAMA ALANI (HERO) -->
+    <section class="hero">
+      <h1>Spor Ve Beslenmenin Gücünü Keşfet!</h1>
+      <p>Sağlıklı yaşam, düzenli antrenman ve doğru beslenme ipuçlarıyla potansiyelinizi yeniden keşfedin.</p>
+      <a class="buton" href="#iletisim">Başvuru Yap</a>
+      <figure>
+        <img src="assets/hero.jpg" alt="Spor salonunda halteri yerden kaldırmaya hazırlanan sporcu">
+      </figure>
+    </section>
+
+    <!-- 3) HİZMET KARTLARI -->
+    <section class="hizmetler" id="hizmetler">
+      <h2>Diyet Rehberi Ve Beslenme</h2>
+
+      <!-- data-filtre değeri, kartların data-kategori değeriyle karşılaştırılır -->
+      <div class="filtreler" role="group" aria-label="Kategori filtresi">
+        <button class="filtre aktif" type="button" data-filtre="tumu" aria-pressed="true">Tümü</button>
+        <button class="filtre" type="button" data-filtre="kas" aria-pressed="false">Kas Gelişimi</button>
+        <button class="filtre" type="button" data-filtre="yag" aria-pressed="false">Yağ Yakımı</button>
+        <button class="filtre" type="button" data-filtre="antrenman" aria-pressed="false">Antrenman Öncesi</button>
+        <button class="filtre" type="button" data-filtre="tarif" aria-pressed="false">Sağlıklı Tarifler</button>
+      </div>
+
+      <div class="kartlar">
+        <article class="kart" data-kategori="kas tarif">
+          <h3>Kas gelişimi için beslenme</h3>
+          <p>Proteini güne yayan, doyurucu ve dengeli öğün fikirleri.</p>
+          <button class="detay" type="button" data-detay="kas">Detaylı Bilgi →</button>
+        </article>
+        <article class="kart" data-kategori="yag">
+          <h3>Yağ yakımı ipuçları</h3>
+          <p>Hızlı diyetler yerine kalıcı ve uygulanabilir alışkanlıklar.</p>
+          <button class="detay" type="button" data-detay="yag">Detaylı Bilgi →</button>
+        </article>
+        <article class="kart" data-kategori="antrenman tarif">
+          <h3>Antrenman öncesi öğünler</h3>
+          <p>Enerjini yükselten, sindirimi kolay besin seçimleri.</p>
+          <button class="detay" type="button" data-detay="antrenman">Detaylı Bilgi →</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- 4) HAKKIMIZDA + SSS -->
+    <div class="bilgi">
+      <section class="hakkimizda" id="hakkimizda">
+        <h2>FitAxis Hakkında</h2>
+        <p>FitAxis; antrenman düzeni, sağlıklı beslenme ve sürdürülebilir diyet alışkanlıklarını sade ve anlaşılır rehberlerle bir araya getirir. Hedefin ister yağ yakımı ister kas gelişimi olsun, karmaşık listeler yerine günlük hayata uyarlanabilir adımlar sunar.</p>
+        <p>Düzenli egzersiz ve dengeli öğün planlamasıyla uzun vadeli gelişim sağlamayı amaçlayan pratik içerikler hazırlar.</p>
+        <p id="hakkindaEk" hidden>Başvuru formunu dolduran herkesin hedefi ve antrenman düzeni ayrı değerlendirilir. İçeriklerimiz genel bilgilendirme amaçlıdır; sağlık sorunu olanlar programa başlamadan önce doktoruna danışmalıdır.</p>
+        <button class="buton" id="hakkindaDugme" type="button" aria-expanded="false" aria-controls="hakkindaEk">Daha Fazla Bilgi</button>
+      </section>
+
+      <section class="sss" id="sss">
+        <h2>Sıkça Sorulan Sorular</h2>
+
+        <div class="soru">
+          <button type="button" aria-expanded="false" aria-controls="cevap1">Hangi beslenme programını uygulamalıyım?</button>
+          <p id="cevap1" hidden>Bu, hedefine, günlük hareketine ve sağlık durumuna bağlıdır. Formu doldurarak hedefini bize iletebilirsin.</p>
+        </div>
+        <div class="soru">
+          <button type="button" aria-expanded="false" aria-controls="cevap2">Antrenman öncesi ve sonrası ne yenmeli?</button>
+          <p id="cevap2" hidden>Öncesinde yulaf veya muz gibi sindirimi kolay karbonhidratlar, sonrasında protein ve karbonhidrat içeren dengeli bir öğün uygundur.</p>
+        </div>
+        <div class="soru">
+          <button type="button" aria-expanded="false" aria-controls="cevap3">Kilo verirken kas kaybını nasıl önlerim?</button>
+          <p id="cevap3" hidden>Kiloyu yavaş ver, her öğünde protein kaynağına yer aç ve direnç antrenmanını bırakma.</p>
+        </div>
+        <div class="soru">
+          <button type="button" aria-expanded="false" aria-controls="cevap4">Diyete nasıl başlamalıyım?</button>
+          <p id="cevap4" hidden>Küçük ve kalıcı değişikliklerle başla: öğünlerini düzenle, su içmeyi unutma, sebzeyi artır.</p>
+        </div>
+      </section>
+    </div>
+
+    <!-- 5) BAŞVURU FORMU: veriler POST ile islem.php dosyasına gider -->
+    <section class="iletisim" id="iletisim">
+      <h2>Kişisel Diyet &amp; Antrenman Formu</h2>
+
+      <!-- novalidate: tarayıcının uyarısı yerine script.js içindeki doğrulama çalışır -->
+      <form id="basvuruFormu" action="islem.php" method="post" novalidate>
+        <div class="alan">
+          <label for="adsoyad">Adınız Soyadınız</label>
+          <input type="text" id="adsoyad" name="adsoyad" maxlength="80" autocomplete="name" aria-describedby="adsoyadHata">
+          <small class="hata" id="adsoyadHata" role="alert"></small>
+        </div>
+        <div class="alan">
+          <label for="telefon">Telefon Numarası</label>
+          <input type="tel" id="telefon" name="telefon" maxlength="20" placeholder="05xx xxx xx xx" autocomplete="tel" aria-describedby="telefonHata">
+          <small class="hata" id="telefonHata" role="alert"></small>
+        </div>
+        <div class="alan">
+          <label for="eposta">E-posta Adresi</label>
+          <input type="email" id="eposta" name="eposta" maxlength="120" placeholder="ornek@mail.com" autocomplete="email" aria-describedby="epostaHata">
+          <small class="hata" id="epostaHata" role="alert"></small>
+        </div>
+        <div class="alan">
+          <label for="hedef">Hedefiniz</label>
+          <select id="hedef" name="hedef" aria-describedby="hedefHata">
+            <option value="">Seçiniz</option>
+            <option>Yağ Yakımı / Kilo Verme</option>
+            <option>Kas Gelişimi</option>
+            <option>Sağlıklı Yaşam</option>
+          </select>
+          <small class="hata" id="hedefHata" role="alert"></small>
+        </div>
+        <div class="alan">
+          <label for="seviye">Haftalık Antrenman Düzeni / Seviyeniz</label>
+          <select id="seviye" name="seviye" aria-describedby="seviyeHata">
+            <option value="">Seçiniz</option>
+            <option>Yeni başlıyorum</option>
+            <option>Haftada 1-2 gün</option>
+            <option>Haftada 3-4 gün</option>
+            <option>Haftada 5 gün ve üzeri</option>
+          </select>
+          <small class="hata" id="seviyeHata" role="alert"></small>
+        </div>
+        <button class="buton" type="submit">Başvuru Yap</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ALT BİLGİ -->
+  <footer class="alt-bilgi">
+    <nav aria-label="Alt menü">
+      <a href="#hizmetler">Hizmetlerimiz</a>
+      <a href="#iletisim">İletişim</a>
+      <a href="#hakkimizda">Hakkımızda</a>
+      <a href="#sss">SSS</a>
+    </nav>
+    <address>Konak, İzmir<br><a href="mailto:bilgi@fitaxis.example">bilgi@fitaxis.example</a></address>
+    <p>© 2026 FitAxis. Web Tasarımı dersi projesi.</p>
+  </footer>
+
+  <!-- AÇILIR PENCERE: içeriği script.js doldurur -->
+  <dialog id="pencere" aria-labelledby="pencereBaslik">
+    <h2 id="pencereBaslik"></h2>
+    <p id="pencereMetin"></p>
+    <ul id="pencereListe"></ul>
+    <button class="buton" id="pencereKapat" type="button">Kapat</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+# Basvuru kayitlari tarayicidan acilamasin
+<Files "kayitlar.txt">
+  Require all denied
+</Files>
